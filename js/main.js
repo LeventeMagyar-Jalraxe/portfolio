@@ -72,6 +72,62 @@ guardianDetails.mink={
     ]
   }
 };
+guardianDetails.iguana = {
+  scientific: "Conolophus marthae",
+  hu: {
+    title: "Galápagosi rózsaszín leguán",
+    story: [
+      "A kritikusan veszélyeztetett rózsaszín leguán kizárólag a Galápagos-szigetek Isabela-szigetén, a Wolf-vulkán lejtőin él. A tudomány 2009-ben írta le önálló fajként.",
+      "A faj egyik különös titkára egy 2026-ban publikált kutatás világított rá: a rózsaszín-fekete felnőttekkel ellentétben a fiókák élénkzöldek, fekete mintázattal.",
+      "Mindössze néhány száz egyedből álló populációját különösen a behurcolt ragadozók veszélyeztetik. A Galápagos Nemzeti Park és a Galápagos Conservancy kutatási és természetvédelmi programokkal dolgozik fennmaradásáért.",
+      "A portrén az arany fény a különös pikkelyeken és mély bőrredőkön kel életre, az evolúció egyik rendkívül ritka és törékeny alkotását jelképezve."
+    ],
+    orgs: [
+      [
+        "Galápagos Nemzeti Park",
+        "Fajvédelem, kutatás és élőhelyvédelem",
+        "https://galapagos.gob.ec/"
+      ],
+      [
+        "Galápagos Conservancy",
+        "A rózsaszín leguán kutatásának és megőrzésének támogatása",
+        "https://www.galapagos.org/"
+      ]
+    ]
+  },
+  en: {
+    title: "Galápagos Pink Land Iguana",
+    story: [
+      "Critically endangered, the pink land iguana survives only on the slopes of Wolf Volcano on Isabela Island in the Galápagos. It was formally described as a distinct species in 2009.",
+      "A study published in 2026 revealed a remarkable detail: unlike the pink-and-black adults, the hatchlings are bright green with black markings.",
+      "With a population estimated at only a few hundred individuals, the species is particularly vulnerable to introduced predators. Galápagos National Park and Galápagos Conservancy support research and conservation efforts to protect its future.",
+      "In this portrait, golden light follows the animal's distinctive scales and deep skin folds, symbolizing one of evolution's rarest and most fragile creations."
+    ],
+    orgs: [
+      [
+        "Galápagos National Park",
+        "Species research and habitat protection",
+        "https://galapagos.gob.ec/"
+      ],
+      [
+        "Galápagos Conservancy",
+        "Research and conservation of the pink land iguana",
+        "https://www.galapagos.org/"
+      ]
+    ]
+  }
+};
+
+Object.assign(translations.en, {
+  gIguanaTitle: "Galápagos Pink Land Iguana",
+  gIguanaShort: "A rare Galápagos endemic whose hatchlings are green, unlike the pink-and-black adults."
+});
+
+Object.assign(translations.hu, {
+  gIguanaTitle: "Galápagosi rózsaszín leguán",
+  gIguanaShort: "A Galápagos-szigetek különleges hüllője, amelynek fiókái zöldek, a felnőttek pedig rózsaszín-feketék."
+});
+
 Object.assign(translations.en,{gMinkTitle:'European Mink',gMinkShort:'An elusive riverside predator with a future worth protecting.'});
 Object.assign(translations.hu,{gMinkTitle:'Európai nyérc',gMinkShort:'A folyópartok rejtőzködő ragadozója, akinek a jövőjéért még tehetünk.'});
 const staticTextHu={
