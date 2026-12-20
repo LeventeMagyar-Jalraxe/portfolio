@@ -130,6 +130,8 @@ Object.assign(translations.hu, {
 
 Object.assign(translations.en,{gMinkTitle:'European Mink',gMinkShort:'An elusive riverside predator with a future worth protecting.'});
 Object.assign(translations.hu,{gMinkTitle:'Európai nyérc',gMinkShort:'A folyópartok rejtőzködő ragadozója, akinek a jövőjéért még tehetünk.'});
+translations.en.guardPrimary = "Primary Project · 8 / 20 completed";
+translations.hu.guardPrimary = "Fő projekt · 8 / 20 elkészült";
 const staticTextHu={
  'Every drawing begins in darkness.':'Minden rajz a sötétségből indul.',
  'Light does not conclude the work.':'A fény nem lezárja a művet,',
